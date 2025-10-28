@@ -37,7 +37,19 @@
       "Bash(timeout 30 npm run dev:*)",
       "Bash(git rm:*)",
       "Bash(npx next:*)",
-      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: TigerBeetle Dashboard specifications and tooling\n\nThis commit initializes the TigerBeetle Dashboard project with comprehensive specifications and development tooling.\n\nKey contents:\n- Ultimate specification documents for dashboard design and API integration\n- Claude Code configuration and commands\n- Postman collection for TigerBeetle REST API\n- Comprehensive wireframes and design system documentation\n- Component library specifications\n- Implementation guidelines\n\nThe tigerbeetle-dashboard directory contains a separate Next.js implementation and has its own git repository.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: TigerBeetle Dashboard specifications and tooling\n\nThis commit initializes the TigerBeetle Dashboard project with comprehensive specifications and development tooling.\n\nKey contents:\n- Ultimate specification documents for dashboard design and API integration\n- Claude Code configuration and commands\n- Postman collection for TigerBeetle REST API\n- Comprehensive wireframes and design system documentation\n- Component library specifications\n- Implementation guidelines\n\nThe tigerbeetle-dashboard directory contains a separate Next.js implementation and has its own git repository.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(timeout 10 npm run dev:*)",
+      "Bash(npm install:*)",
+      "Bash(tasklist:*)",
+      "Bash(tee:*)",
+      "Bash(npx:*)",
+      "Bash(cat:*)",
+      "Bash(gh --version:*)",
+      "Bash(gh auth status:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git commit:*)",
+      "Bash(timeout 15 npm run dev:*)",
+      "Bash(git push)"
     ],
     "deny": [],
     "ask": []
